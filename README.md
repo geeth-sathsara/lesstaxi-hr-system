@@ -3,8 +3,10 @@
 A full-stack web application built for the LessTaxi Software Engineer Trainee Technical Assignment. It allows administrators to manage employee accounts and review monthly attendance reports, while employees can securely check in and check out.
 
 ## Live Demo
-- **Frontend:** `your-vercel-url-here`
-- **Backend API:** `your-render-url-here`
+- **Frontend (Netlify):** https://lesstaxi-hr-system.netlify.app/
+- **Backend API (Render):** https://lesstaxi-hr-backend.onrender.com/api
+
+> **Note:** The backend is hosted on Render's free tier, so the first request after a period of inactivity may take ~50 seconds to wake up.
 
 ## Tech Stack
 - **Frontend:** React (Vite), Tailwind CSS, Axios, React Router, Lucide Icons
