@@ -30,7 +30,7 @@ A full-stack web application built for the LessTaxi Software Engineer Trainee Te
 ```env
 PORT=5000
 MONGO_URI=mongodb_atlas_connection_string
-JWT_SECRET=your_jwt_secret_key
+JWT_SECRET=jwt_secret_key
 ```
 
 ### Frontend (`frontend/.env`)
