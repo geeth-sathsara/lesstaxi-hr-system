@@ -42,7 +42,7 @@ VITE_API_URL=http://localhost:5000/api
 
 ### 1. Clone the Repository
 ```bash
-git clone <your-repo-url>
+git clone <repo-url>
 cd lesstaxi-hr-system
 ```
 
