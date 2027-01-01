@@ -29,7 +29,7 @@ A full-stack web application built for the LessTaxi Software Engineer Trainee Te
 ### Backend (`backend/.env`)
 ```env
 PORT=5000
-MONGO_URI=your_mongodb_atlas_connection_string
+MONGO_URI=mongodb_atlas_connection_string
 JWT_SECRET=your_jwt_secret_key
 ```
 
